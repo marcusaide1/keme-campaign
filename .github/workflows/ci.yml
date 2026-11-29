@@ -1,0 +1,52 @@
+name: CI — Lint, Test & Container Build
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Lint & Test (Node ${{ matrix.node-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20, 22]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Run syntax, CSS & secret-hygiene checks
+        run: npm run lint
+
+      - name: Run automated unit & integration tests
+        run: npm test
+
+  docker-check:
+    name: Verify Production Docker Image
+    runs-on: ubuntu-latest
+    needs: verify
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t hon-apara-keme-campaign:ci .
+
+      - name: Smoke-test container health endpoint
+        run: |
+          docker run -d --name campaign-smoke -p 3000:3000 hon-apara-keme-campaign:ci
+          sleep 2
+          curl -fsS http://127.0.0.1:3000/api/health
+          docker rm -f campaign-smoke

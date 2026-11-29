@@ -28,4 +28,23 @@ A full-stack campaign website for **Hon. Apara Keme** serving **Delta State — 
    npm run dev
    ```
 3. Open `http://localhost:3000` in your browser.
+
+## CI/CD Pipeline & Deployment
+
+### Local CI Verification
+Run the exact same lint and test suite executed in GitHub Actions:
+```bash
+npm run ci
+```
+
+### GitHub Actions Workflows
+- **CI (`.github/workflows/ci.yml`)**: Runs on every push and pull request to `main`/`master` across Node.js 20 and 22 — executes syntax/CSS/secret checks (`npm run lint`), automated unit & HTTP integration tests (`npm test`), and a Docker container build + `/api/health` smoke test.
+- **CD (`.github/workflows/cd.yml`)**: Runs on push to `main`/`master` (or manual dispatch) — gates on `npm run ci`, builds and publishes a production Docker image to **GitHub Container Registry (`ghcr.io`)**, and triggers an optional `DEPLOY_WEBHOOK_URL` secret (compatible with Render, Railway, Coolify, Fly.io, or custom VPS webhooks).
+
+### Docker
+```bash
+docker build -t hon-apara-keme-campaign .
+docker run -p 3000:3000 --env-file .env hon-apara-keme-campaign
+```
+
 # keme-campaign
