@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hon. Apara Keme — Delta State — Patani Campaign &amp; AI Assistant</title>
+  <meta
+    name="description"
+    content="Official campaign website for Hon. Apara Keme serving Delta State — Patani, featuring legislative priorities, Voter Hub, volunteer signup, and an interactive AI Campaign Assistant."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css?v=4" />
+</head>
+<body>
+  <!-- Top Grassroots Bar -->
+  <div class="top-strip">
+    <div class="container top-strip__inner">
+      <span class="top-strip__text">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <strong>DELTA STATE — PATANI:</strong> Ask our Campaign AI Assistant about Hon. Apara Keme’s platform, voting info, or how to volunteer.
+      </span>
+      <div class="top-strip__actions">
+        <button type="button" class="top-strip__link" data-open-chat>
+          Launch AI Assistant &rarr;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-bar">
+      <a href="#top" class="brand" aria-label="Hon. Apara Keme Campaign Home">
+        <span class="brand__mark">HON. APARA KEME</span>
+        <span class="brand__sub">DELTA STATE — PATANI</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#priorities">Priorities</a>
+        <a href="#about">Meet Hon. Apara Keme</a>
+        <a href="#voters">Delta State — Patani Voters</a>
+        <a href="#news">News</a>
+        <a href="#volunteer">Volunteer</a>
+      </nav>
+
+      <div class="nav-cta">
+        <button type="button" class="btn btn--ai-pill" data-open-chat>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z" />
+          </svg>
+          Ask AI
+        </button>
+        <a href="#volunteer" class="btn btn--crimson">
+          Volunteer
+        </a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav__inner">
+        <a href="#priorities" class="mobile-nav__link">Priorities &amp; Record</a>
+        <a href="#about" class="mobile-nav__link">Meet Hon. Apara Keme</a>
+        <a href="#voters" class="mobile-nav__link">Delta State — Patani Voter Hub</a>
+        <a href="#news" class="mobile-nav__link">News &amp; Dispatches</a>
+        <a href="#volunteer" class="mobile-nav__link">Volunteer</a>
+        <div class="mobile-nav__actions">
+          <button type="button" class="btn btn--ai-pill btn--block" data-open-chat>
+            Ask Campaign AI Assistant
+          </button>
+          <a href="#volunteer" class="btn btn--crimson btn--block">
+            Volunteer with Team Hon. Apara Keme
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="eyebrow">
+            <span class="eyebrow__bar" aria-hidden="true"></span>
+            REPRESENTING DELTA STATE — PATANI
+          </div>
+          <h1 class="hero__title">
+            FIGHTING FOR DELTA STATE — PATANI.<br />
+            <span class="hero__title-accent">DELIVERING RESULTS.</span>
+          </h1>
+          <p class="hero__lead">
+            From championing clean-energy jobs and lowering healthcare costs for families to driving transparent governance and lasting infrastructure, <strong>Hon. Apara Keme</strong> is working every day for every community across <strong>Delta State — Patani</strong>.
+          </p>
+
+          <!-- Join Team Hon. Apara Keme Form -->
+          <form class="join-card" id="joinForm" novalidate>
+            <div class="join-card__header">
+              <span class="join-card__title">JOIN TEAM HON. APARA KEME</span>
+              <span class="join-card__hint">Get Delta State — Patani campaign updates &amp; local action alerts</span>
+            </div>
+            <div class="join-card__fields">
+              <label class="sr-only" for="joinEmail">Email address</label>
+              <input
+                type="email"
+                id="joinEmail"
+                name="email"
+                placeholder="Email address"
+                required
+                autocomplete="email"
+              />
+              <label class="sr-only" for="joinZip">Postal Code</label>
+              <input
+                type="text"
+                id="joinZip"
+                name="zip"
+                placeholder="Postal code (e.g. 333101)"
+                inputmode="numeric"
+                maxlength="10"
+                required
+                autocomplete="postal-code"
+              />
+              <button type="submit" class="btn btn--crimson join-card__submit">
+                Join Now
+              </button>
+            </div>
+            <p class="form-feedback" id="joinFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <!-- Hero Visual & Inline AI Teaser -->
+        <div class="hero__visual">
+          <div class="hero-photo-frame">
+            <img
+              src="/assets/delta-patani-hero.jpg?v=2"
+              alt="Hon. Keme Apare — Special Assistant to the Delta State Governor on Youth Mobilization, Delta State — Patani"
+              class="hero-photo"
+            />
+          </div>
+
+          <div class="hero-ai-card">
+            <div class="hero-ai-card__top">
+              <div class="ai-avatar-badge" aria-hidden="true">AI</div>
+              <div>
+                <h2 class="hero-ai-card__title">Ask the Campaign AI Assistant</h2>
+                <p class="hero-ai-card__sub" id="heroAiStatus">
+                  Instant answers on Hon. Apara Keme’s platform, healthcare, jobs &amp; voting
+                </p>
+              </div>
+            </div>
+            <div class="hero-ai-card__chips">
+              <button
+                type="button"
+                class="prompt-chip"
+                data-ask-ai="What is Hon. Apara Keme's plan for lowering healthcare costs in Delta State — Patani?"
+              >
+                Healthcare &amp; families
+              </button>
+              <button
+                type="button"
+                class="prompt-chip"
+                data-ask-ai="Tell me about clean energy and local jobs in Delta State — Patani."
+              >
+                Clean energy &amp; jobs
+              </button>
+              <button
+                type="button"
+                class="prompt-chip"
+                data-ask-ai="How do I check my voter registration and polling unit in Delta State — Patani?"
+              >
+                Voter registration
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Metrics Strip -->
+    <section class="metrics-strip" aria-label="Key campaign priorities">
+      <div class="container metrics-grid">
+        <div class="metric-item">
+          <div class="metric-item__value">HEALTHCARE</div>
+          <div class="metric-item__label">Lowering medicine bills &amp; expanding clinics in Delta State — Patani</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-item__value">CLEAN ENERGY</div>
+          <div class="metric-item__label">Solar initiatives &amp; local jobs across Delta State — Patani</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-item__value">ACCOUNTABILITY</div>
+          <div class="metric-item__label">Transparent governance &amp; anti-corruption oversight</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-item__value">ALL WARDS</div>
+          <div class="metric-item__label">Roads, clean water &amp; broadband across Delta State — Patani</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Priorities & Legislative Record -->
+    <section class="section section--light" id="priorities">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">RECORD &amp; PLATFORM</span>
+            <h2 class="section-title">DELIVERING FOR DELTA STATE — PATANI FAMILIES</h2>
+          </div>
+          <p class="section-desc">
+            Filter Hon. Apara Keme’s core priorities and community commitments—or click any issue to ask our AI Assistant for deeper details.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter campaign priorities">
+          <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All Priorities</button>
+          <button type="button" class="filter-pill" data-filter="economy" role="tab" aria-selected="false">Economy &amp; Jobs</button>
+          <button type="button" class="filter-pill" data-filter="healthcare" role="tab" aria-selected="false">Healthcare</button>
+          <button type="button" class="filter-pill" data-filter="oversight" role="tab" aria-selected="false">Oversight &amp; Ethics</button>
+          <button type="button" class="filter-pill" data-filter="families" role="tab" aria-selected="false">Families &amp; Infrastructure</button>
+        </div>
+
+        <div class="priorities-grid" id="prioritiesGrid">
+          <article class="issue-card" data-category="economy">
+            <span class="issue-card__tag">Economy &amp; Clean Energy</span>
+            <h3 class="issue-card__title">Clean Energy &amp; Local Enterprise</h3>
+            <p class="issue-card__body">
+              Championing domestic solar energy deployment, reliable local power, youth vocational training, and enterprise support to create good-paying jobs across <strong>Delta State — Patani</strong>.
+            </p>
+            <button
+              type="button"
+              class="issue-card__action"
+              data-ask-ai="Explain Hon. Apara Keme's clean energy and local job creation plan for Delta State — Patani."
+            >
+              Ask AI about Jobs &amp; Energy &rarr;
+            </button>
+          </article>
+
+          <article class="issue-card" data-category="healthcare">
+            <span class="issue-card__tag">Healthcare Costs</span>
+            <h3 class="issue-card__title">Lowering Prescription &amp; Medical Costs</h3>
+            <p class="issue-card__body">
+              Working to cap out-of-pocket medical bills, strengthen primary health centers, and streamline specialized pediatric and maternal care for families across <strong>Delta State — Patani</strong>.
+            </p>
+            <button
+              type="button"
+              class="issue-card__action"
+              data-ask-ai="What is Hon. Apara Keme doing to lower healthcare and medicine costs in Delta State — Patani?"
+            >
+              Ask AI about Healthcare &rarr;
+            </button>
+          </article>
+
+          <article class="issue-card" data-category="oversight">
+            <span class="issue-card__tag">Anti-Corruption &amp; Oversight</span>
+            <h3 class="issue-card__title">Transparent Governance &amp; Ethics</h3>
+            <p class="issue-card__body">
+              Driving fearless oversight of public projects, infrastructure budgets, and essential services across <strong>Delta State — Patani</strong> while championing strict accountability standards.
+            </p>
+            <button
+              type="button"
+              class="issue-card__action"
+              data-ask-ai="What anti-corruption and public accountability reforms does Hon. Apara Keme champion for Delta State — Patani?"
+            >
+              Ask AI about Accountability &rarr;
+            </button>
+          </article>
+
+          <article class="issue-card" data-category="families">
+            <span class="issue-card__tag">Delta State — Patani Infrastructure</span>
+            <h3 class="issue-card__title">Roads, Riverine Links, Water &amp; Broadband</h3>
+            <p class="issue-card__body">
+              Delivering durable investments in connecting roads, bridges, flood protection, potable water systems, and high-speed internet across every ward in <strong>Delta State — Patani</strong>.
+            </p>
+            <button
+              type="button"
+              class="issue-card__action"
+              data-ask-ai="How does Hon. Apara Keme plan to deliver roads, flood resilience, clean water, and broadband to Delta State — Patani?"
+            >
+              Ask AI about Infrastructure &rarr;
+            </button>
+          </article>
+
+          <article class="issue-card" data-category="families">
+            <span class="issue-card__tag">Families &amp; Housing</span>
+            <h3 class="issue-card__title">Affordable Housing &amp; Child Protection</h3>
+            <p class="issue-card__body">
+              Fighting to lower housing costs, protect riverine homes, expand education scholarships, and strengthen child welfare programs throughout <strong>Delta State — Patani</strong>.
+            </p>
+            <button
+              type="button"
+              class="issue-card__action"
+              data-ask-ai="What is Hon. Apara Keme's platform on lowering housing costs and supporting families in Delta State — Patani?"
+            >
+              Ask AI about Housing &amp; Families &rarr;
+            </button>
+          </article>
+
+          <article class="issue-card" data-category="oversight">
+            <span class="issue-card__tag">Public Safety &amp; Justice</span>
+            <h3 class="issue-card__title">Community Safety &amp; Fair Institutions</h3>
+            <p class="issue-card__body">
+              Advocating community-led safety partnerships, youth opportunity programs, and accountable public institutions that protect every resident of <strong>Delta State — Patani</strong>.
+            </p>
+            <button
+              type="button"
+              class="issue-card__action"
+              data-ask-ai="Tell me about Hon. Apara Keme's priorities on public safety and institutional accountability in Delta State — Patani."
+            >
+              Ask AI about Public Safety &rarr;
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet Hon. Apara Keme Section -->
+    <section class="section section--navy" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <div class="about-photo-wrap">
+            <img
+              src="/assets/delta-patani-clean-energy.jpg?v=2"
+              alt="Hon. Apara Keme with Delta State leadership and community supporters in Delta State — Patani"
+              class="about-photo"
+            />
+          </div>
+          <blockquote class="campaign-quote">
+            “Accountability isn’t optional. Whether it’s bringing clean-energy jobs and durable roads to Delta State — Patani or standing up for transparent governance, our people deserve leaders who do the work.”
+            <footer>— Hon. Apara Keme Campaign, Delta State — Patani</footer>
+          </blockquote>
+        </div>
+
+        <div class="about-content">
+          <span class="section-kicker section-kicker--light">MEET HON. APARA KEME</span>
+          <h2 class="section-title section-title--light">
+            DELTA STATE — PATANI ROOTS.<br />ACCOUNTABLE LEADERSHIP.
+          </h2>
+          <p class="about-lead">
+            Deeply rooted in <strong>Delta State — Patani</strong>, <strong>Hon. Apara Keme</strong> has built a career focused on community service, transparent oversight, and practical economic progress for working families.
+          </p>
+
+          <ol class="timeline">
+            <li class="timeline__item">
+              <span class="timeline__badge">Roots</span>
+              <div>
+                <h4>Born &amp; Grounded in Delta State — Patani</h4>
+                <p>Shaped by the strength, enterprise, and community solidarity of families across Delta State — Patani.</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__badge">Advocacy</span>
+              <div>
+                <h4>Community &amp; Youth Empowerment</h4>
+                <p>Partnered with local leaders, women’s groups, and youth associations across Delta State — Patani to expand education and job skills.</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__badge">Oversight</span>
+              <div>
+                <h4>Championing Public Accountability</h4>
+                <p>Stood firmly for open project monitoring, fair service delivery, and ethical stewardship of public resources.</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__badge">Leadership</span>
+              <div>
+                <h4>Delivering for Delta State — Patani</h4>
+                <p>Leading a grassroots movement for clean-energy jobs, affordable healthcare, modern infrastructure, and accountable representation.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="about-actions">
+            <a href="#volunteer" class="btn btn--crimson">Join Team Hon. Apara Keme</a>
+            <button
+              type="button"
+              class="btn btn--outline-light"
+              data-ask-ai="Tell me about Hon. Apara Keme's background and leadership vision for Delta State — Patani."
+            >
+              Ask AI About Hon. Apara Keme
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Delta State — Patani Voter Hub & Upcoming Events -->
+    <section class="section section--white" id="voters">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">DELTA STATE — PATANI VOTER HUB</span>
+            <h2 class="section-title">EVERY VOICE. EVERY WARD.</h2>
+          </div>
+          <p class="section-desc">
+            Verify your voter registration in Delta State — Patani, confirm your polling unit, or connect with grassroots organizers in your community.
+          </p>
+        </div>
+
+        <div class="voter-hub-grid">
+          <div class="voter-box">
+            <h3 class="voter-box__title">Delta State — Patani Voter Checklist</h3>
+            <ul class="voter-list">
+              <li>
+                <strong>1. Verify Your Voter Registration &amp; Polling Unit</strong>
+                <span>Confirm your active registration status and exact polling unit in Delta State — Patani on the official INEC portal.</span>
+              </li>
+              <li>
+                <strong>2. Permanent Voter Card (PVC)</strong>
+                <span>Ensure your PVC is collected and ready ahead of Election Day in Delta State — Patani.</span>
+              </li>
+              <li>
+                <strong>3. Mobilize Your Ward &amp; Neighbors</strong>
+                <span>Join Team Hon. Apara Keme’s voter education drives so every eligible citizen in Delta State — Patani participates.</span>
+              </li>
+            </ul>
+            <div class="voter-box__actions">
+              <a
+                href="https://cvr.inecnigeria.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--primary"
+              >
+                Open INEC Voter Portal &nearr;
+              </a>
+              <button
+                type="button"
+                class="btn btn--outline-dark"
+                data-ask-ai="What do I need to know about voter registration and polling units in Delta State — Patani?"
+              >
+                Ask AI Voter Assistant
+              </button>
+            </div>
+          </div>
+
+          <div class="events-box">
+            <div class="events-box__header">
+              <h3 class="voter-box__title">Grassroots Organizing in Delta State — Patani</h3>
+              <span class="events-badge">Team Hon. Apara Keme</span>
+            </div>
+
+            <div class="event-list">
+              <div class="event-row">
+                <div class="event-row__loc">DELTA STATE — PATANI &bull; WARD OUTREACH</div>
+                <div class="event-row__info">
+                  <strong>Delta State — Patani Weekend Canvass Launch</strong>
+                  <span>Door-to-door voter outreach &amp; neighbor conversations</span>
+                </div>
+                <button type="button" class="btn btn--sm btn--outline-dark" data-rsvp-county="Delta State — Patani" data-rsvp-role="Canvassing">
+                  Sign Up
+                </button>
+              </div>
+
+              <div class="event-row">
+                <div class="event-row__loc">DELTA STATE — PATANI &bull; COMMUNITY</div>
+                <div class="event-row__info">
+                  <strong>Delta State — Patani Community Phone Bank</strong>
+                  <span>Virtual &amp; in-person voter outreach across local wards</span>
+                </div>
+                <button type="button" class="btn btn--sm btn--outline-dark" data-rsvp-county="Delta State — Patani" data-rsvp-role="Phone Banking">
+                  Sign Up
+                </button>
+              </div>
+
+              <div class="event-row">
+                <div class="event-row__loc">DELTA STATE — PATANI &bull; TOWN HALL</div>
+                <div class="event-row__info">
+                  <strong>Delta State — Patani Working Families Roundtable</strong>
+                  <span>Clean-energy jobs, healthcare costs &amp; local infrastructure</span>
+                </div>
+                <button type="button" class="btn btn--sm btn--outline-dark" data-rsvp-county="Delta State — Patani" data-rsvp-role="Host a Community Event">
+                  Sign Up
+                </button>
+              </div>
+
+              <div class="event-row">
+                <div class="event-row__loc">DELTA STATE — PATANI &bull; VIRTUAL</div>
+                <div class="event-row__info">
+                  <strong>Delta State — Patani Digital Outreach &amp; Text Bank</strong>
+                  <span>Volunteer from home anywhere in Delta State — Patani or the diaspora</span>
+                </div>
+                <button type="button" class="btn btn--sm btn--outline-dark" data-rsvp-county="Delta State — Patani (Virtual)" data-rsvp-role="Text Banking">
+                  Sign Up
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- News & Dispatches -->
+    <section class="section section--light" id="news">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">PRESS ROOM</span>
+            <h2 class="section-title">LATEST CAMPAIGN DISPATCHES</h2>
+          </div>
+          <button type="button" class="btn btn--outline-dark" data-open-chat>
+            Ask AI About Campaign News &rarr;
+          </button>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card">
+            <span class="news-card__meta">CLEAN ENERGY &bull; DELTA STATE — PATANI</span>
+            <h3 class="news-card__title">Building a Clean-Energy &amp; Local Enterprise Hub in Delta State — Patani</h3>
+            <p class="news-card__excerpt">
+              How solar energy expansion, skills training, and small-business investment can unlock lasting jobs across Delta State — Patani.
+            </p>
+            <button type="button" class="news-card__btn" data-open-news="sema">
+              Read Dispatch &rarr;
+            </button>
+          </article>
+
+          <article class="news-card">
+            <span class="news-card__meta">HEALTHCARE &bull; DELTA STATE — PATANI</span>
+            <h3 class="news-card__title">Lowering Medicine Costs &amp; Expanding Family Care in Delta State — Patani</h3>
+            <p class="news-card__excerpt">
+              Hon. Apara Keme’s commitment to accessible primary health centers, maternal care, and affordable essential medicines.
+            </p>
+            <button type="button" class="news-card__btn" data-open-news="healthcare">
+              Read Dispatch &rarr;
+            </button>
+          </article>
+
+          <article class="news-card">
+            <span class="news-card__meta">OVERSIGHT &bull; DELTA STATE — PATANI</span>
+            <h3 class="news-card__title">Transparent Oversight: Demanding Results for Delta State — Patani</h3>
+            <p class="news-card__excerpt">
+              Championing open project tracking, durable infrastructure delivery, and ethical public leadership for every ward.
+            </p>
+            <button type="button" class="news-card__btn" data-open-news="oversight">
+              Read Dispatch &rarr;
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Volunteer / Take Action -->
+    <section class="section section--gradient" id="volunteer">
+      <div class="container volunteer-grid">
+        <div class="volunteer-info">
+          <span class="section-kicker section-kicker--light">TAKE ACTION</span>
+          <h2 class="section-title section-title--light">VOLUNTEER WITH TEAM HON. APARA KEME</h2>
+          <p class="volunteer-lead">
+            Grassroots campaigns are won neighbor-to-neighbor. Whether you have an hour to call supporters or want to organize in your ward across <strong>Delta State — Patani</strong>, we have a place for you on the team.
+          </p>
+          <div class="volunteer-highlights">
+            <div class="v-stat">
+              <strong>No Experience Needed</strong>
+              <span>Full orientation provided for every canvass, town hall, and outreach shift in Delta State — Patani.</span>
+            </div>
+            <div class="v-stat">
+              <strong>Local &amp; Remote Roles</strong>
+              <span>Join events in person in Delta State — Patani or support digitally from anywhere.</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="volunteer-form" id="volunteerForm" novalidate>
+          <h3 class="volunteer-form__title">Sign Up to Volunteer</h3>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="volFirstName">First Name *</label>
+              <input type="text" id="volFirstName" name="firstName" required placeholder="First name" />
+            </div>
+            <div class="form-field">
+              <label for="volLastName">Last Name *</label>
+              <input type="text" id="volLastName" name="lastName" required placeholder="Last name" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="volEmail">Email Address *</label>
+              <input type="email" id="volEmail" name="email" required placeholder="you@example.com" />
+            </div>
+            <div class="form-field">
+              <label for="volZip">Postal Code *</label>
+              <input type="text" id="volZip" name="zip" required inputmode="numeric" maxlength="10" placeholder="333101" />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="volCounty">Location / Ward (Optional)</label>
+            <input type="text" id="volCounty" name="county" placeholder="Delta State — Patani" />
+          </div>
+
+          <fieldset class="role-fieldset">
+            <legend>How would you like to help?</legend>
+            <div class="role-chips" id="volunteerRoles">
+              <label class="role-chip">
+                <input type="checkbox" name="interests" value="Canvassing" />
+                <span>Door-to-Door Canvassing</span>
+              </label>
+              <label class="role-chip">
+                <input type="checkbox" name="interests" value="Phone Banking" />
+                <span>Phone Banking</span>
+              </label>
+              <label class="role-chip">
+                <input type="checkbox" name="interests" value="Text Banking" />
+                <span>Text Banking</span>
+              </label>
+              <label class="role-chip">
+                <input type="checkbox" name="interests" value="Host a Community Event" />
+                <span>Host a Community Event</span>
+              </label>
+              <label class="role-chip">
+                <input type="checkbox" name="interests" value="Campus Organizing" />
+                <span>Youth &amp; Campus Organizing</span>
+              </label>
+              <label class="role-chip">
+                <input type="checkbox" name="interests" value="Ward Captain" />
+                <span>Ward Captain</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <button type="submit" class="btn btn--crimson btn--block btn--lg">
+            Join the Volunteer Team
+          </button>
+          <p class="form-feedback" id="volunteerFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand__mark">HON. APARA KEME</span>
+          <span class="brand__sub">DELTA STATE — PATANI</span>
+        </div>
+        <p class="footer-copy">
+          Grassroots campaign website &amp; interactive AI Assistant for Hon. Apara Keme serving Delta State — Patani.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#priorities">Priorities &amp; Record</a>
+        <a href="#about">Meet Hon. Apara Keme</a>
+        <a href="#voters">Delta State — Patani Voters</a>
+        <a href="#news">Press Room</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Take Action</h4>
+        <a href="#volunteer">Volunteer</a>
+        <a href="#voters">Voter Checklist</a>
+        <button type="button" class="footer-link-btn" data-open-chat>AI Campaign Assistant</button>
+      </div>
+
+      <div class="footer-col">
+        <h4>Voter Resources</h4>
+        <a href="https://cvr.inecnigeria.org/" target="_blank" rel="noopener noreferrer">INEC Voter Portal &nearr;</a>
+        <a href="#voters">Delta State — Patani Voter Checklist</a>
+        <a href="#volunteer">Local Ward Organizing</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="disclaimer-box">
+        HON. APARA KEME CAMPAIGN &bull; DELTA STATE — PATANI
+      </div>
+      <p class="footer-legal">
+        Official community campaign web application for Delta State — Patani.
+      </p>
+    </div>
+  </footer>
+
+  <!-- News Reader Modal -->
+  <div class="modal-backdrop" id="newsModal" hidden aria-hidden="true">
+    <div class="modal modal--wide" role="dialog" aria-modal="true" aria-labelledby="newsModalTitle">
+      <button type="button" class="modal__close" data-close-modal="newsModal" aria-label="Close article">&times;</button>
+      <span class="section-kicker" id="newsModalMeta">PRESS ROOM</span>
+      <h2 id="newsModalTitle" class="modal__title"></h2>
+      <div id="newsModalBody" class="article-body"></div>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="newsAskAiBtn">
+          Ask AI Assistant About This Story
+        </button>
+        <button type="button" class="btn btn--outline-dark" data-close-modal="newsModal">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating AI Campaign Assistant Launcher -->
+  <button
+    type="button"
+    class="chat-launcher"
+    id="chatLauncher"
+    aria-label="Open Hon. Apara Keme Campaign AI Assistant"
+    aria-expanded="false"
+    aria-controls="chatDrawer"
+  >
+    <span class="chat-launcher__icon" aria-hidden="true">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+        <path d="M12 7v4" />
+        <path d="M10 9h4" />
+      </svg>
+    </span>
+    <span class="chat-launcher__text">
+      <strong>Ask Campaign AI</strong>
+      <small>Delta State — Patani</small>
+    </span>
+    <span class="chat-launcher__dot" aria-hidden="true"></span>
+  </button>
+
+  <!-- AI Campaign Assistant Chat Panel -->
+  <aside
+    class="chat-drawer"
+    id="chatDrawer"
+    role="dialog"
+    aria-label="Hon. Apara Keme Campaign AI Assistant"
+    hidden
+  >
+    <div class="chat-header">
+      <div class="chat-header__identity">
+        <div class="chat-header__avatar" aria-hidden="true">AK</div>
+        <div>
+          <h2 class="chat-header__title">Hon. Apara Keme AI Assistant</h2>
+          <div class="chat-header__status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="chatProviderLabel">Connecting...</span>
+          </div>
+        </div>
+      </div>
+      <div class="chat-header__controls">
+        <button type="button" class="icon-btn" id="chatResetBtn" title="Start new conversation" aria-label="Reset conversation">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+            <path d="M3 3v5h5" />
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" id="chatCloseBtn" title="Close assistant" aria-label="Close AI assistant">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+    <div class="chat-suggestions" id="chatSuggestions" aria-label="Suggested questions"></div>
+
+    <form class="chat-composer" id="chatForm">
+      <label class="sr-only" for="chatInput">Ask a question about Hon. Apara Keme or voting in Delta State — Patani</label>
+      <textarea
+        id="chatInput"
+        rows="1"
+        maxlength="1000"
+        placeholder="Ask about Hon. Apara Keme, priorities, or voting in Delta State — Patani..."
+        required
+      ></textarea>
+      <button type="submit" class="chat-send-btn" id="chatSendBtn" aria-label="Send message">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13" />
+          <polygon points="22 2 15 22 11 13 2 9 22 2" />
+        </svg>
+      </button>
+    </form>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

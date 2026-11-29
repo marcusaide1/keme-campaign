@@ -1,0 +1,23 @@
+{
+  "name": "hon-apara-keme-campaign-ai",
+  "version": "1.0.0",
+  "description": "Hon. Apara Keme campaign website for Delta State — Patani with an integrated AI Assistant Chatbot",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "campaign",
+    "website",
+    "ai-chatbot",
+    "delta-state",
+    "patani",
+    "hon-apara-keme"
+  ],
+  "license": "MIT"
+}
